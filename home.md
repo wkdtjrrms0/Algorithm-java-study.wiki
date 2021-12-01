@@ -1,3 +1,4 @@
+# Commit message convention
 Base Concept 
 > type: subject  
 ,,, (empty line)  
