@@ -13,6 +13,6 @@ footer
  - Add PS(문제의 유형): 문제에 대한 소스를 최초로 커밋합니다.
  - Change PS(문제의 유형): 기존에 커밋했던 소스를 변경합니다.
 ## body
- - #문제번호(알고리즘 사이트) ===> ex) #1234(BOJ), #1234(Programmers), #1234(Leetcode)
+ - 알고리즘 사이트(#문제번호) ===> ex) BOJ(#1234), Programmers(#1234), Leetcode(#1234)
 ## footer
  - 별도 작성하지 않음.
